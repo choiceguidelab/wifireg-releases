@@ -14,11 +14,11 @@ It pulls pending requests from JIRA, lists them, and registers the ones an opera
 
 Single file (replace it to update; takes a few seconds to start because it unpacks itself):
 
-https://github.com/yonguncho/wifireg-releases/releases/latest/download/WiFiReg.exe
+https://github.com/choiceguidelab/wifireg-releases/releases/latest/download/WiFiReg.exe
 
 Folder version (starts faster):
 
-https://github.com/yonguncho/wifireg-releases/releases/latest/download/WiFiReg-win64.zip
+https://github.com/choiceguidelab/wifireg-releases/releases/latest/download/WiFiReg-win64.zip
 
 Settings and history are kept in `%LOCALAPPDATA%\WiFiReg`, not next to the program, so either form can be
 replaced with a newer one without losing them.
